@@ -21,6 +21,7 @@ Estudos de logo do navegador [Godri](https://github.com/DanielGodriNeto/godri).
 | [09](rodada-09/) | Letras feitas com o mesmo motor e a mesma grade de pixel do ícone do navegador. | <img src="rodada-09/prancha.png" alt="Prancha da rodada 09" width="420"> |
 | [10](rodada-10/) | Versão B da rodada 3 com os peixes separados nos encontros. | <img src="rodada-10/prancha.png" alt="Prancha da rodada 10" width="420"> |
 | [11](rodada-11/) | Dez variações em uma cor. | <img src="rodada-11/todas-1.png" alt="Prancha da rodada 11" width="420"><br><img src="rodada-11/todas-2.png" alt="Prancha da rodada 11" width="420"> |
+| [12](rodada-12/) | Trinta variações em seis temas, com comparação e pesquisa. A prancha mostra as finalistas, não a logo final. [Pesquisa](rodada-12/pesquisa/inspiracoes.md) e [comparação](rodada-12/comparacao/decisao.md). | <img src="rodada-12/comparacao/finalistas.png" alt="Prancha de finalistas da rodada 12" width="420"> |
 
 A pasta [`originais/`](originais/) guarda o ícone atual do navegador, usado como referência.
 
@@ -33,3 +34,5 @@ Cada script roda de dentro da própria pasta, por exemplo `python -B build_v5.py
 - As demais precisam do repositório [godri](https://github.com/DanielGodriNeto/godri), direta ou indiretamente. O padrão é um clone em `godri`, ao lado de `godri-logos`. Para outro local, defina `GODRI_DIR`.
 - Algumas rodadas leem arquivos de rodadas anteriores. Mantenha a estrutura de pastas.
 - Os rótulos das pranchas usam a fonte Bahnschrift, que vem com o Windows.
+- A rodada 12 tem um gerador em cada subpasta. `comparacao/gerar.py` monta a comparação. Alguns rótulos em japonês usam a fonte Yu Gothic, do Windows.
+- As imagens de referência da pesquisa têm créditos em [LICENCAS.md](rodada-12/pesquisa/imagens/LICENCAS.md). Sem licença livre clara, fica só o link.

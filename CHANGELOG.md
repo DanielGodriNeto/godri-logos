@@ -11,3 +11,4 @@
 - Rodada 09: letras na grade de pixel do ícone do navegador.
 - Rodada 10: versão B da rodada 03 com os peixes separados.
 - Rodada 11: dez variações em uma cor.
+- Rodada 12: trinta variações em seis temas, pesquisa de referências e comparação.
